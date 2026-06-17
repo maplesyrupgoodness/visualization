@@ -10,23 +10,20 @@
 - For each visualization (good and bad):  
     - Explain (with reference to material covered up to date, along with readings and other scholarly sources, as needed) why you classified that visualization the way you did.
       ```
-      Your answer...
+      Good: https://public.tableau.com/app/profile/tedy.iskandar/viz/FishingSpotinIndonesia/Dashboard
+      Bad: Focusing on first noodle bowl graph only: https://public.tableau.com/app/profile/aakarsh/viz/BeyondtheBowlIronViz2026/Noodles_History
+      Sources: Class course contents.  
 
+      For the good visualization. 1st: The central point is readily apparent from both the title and the map showing where the most concentrated fishing activity is in Indonesia. 2nd: The choice of using a geographic map suits the topic because the topic is inherently spatial. The map quickly orients the reader to the correct location and highlights where activity concentrates, providing far more geographic information than a bar chart could. This matches the Financial Times Visual Vocabulary, which reserves spatial maps for cases where geographic location matters most. rd: The design uses several Gestalt principles such as proximity and similarity make the dense teal cluster around Papua read instantly as one "hot zone," and enclosure (the dashed circles) ties regions to their annotations — which lowers my extraneous cognitive load in understanding the map.As well, because bubble size encodes fishing hours, this layers a second variable onto the map without crowding it.
 
-
-
-
-
+      The bad one is about noodle consumption. 1st: The choice of irregular polygon shapes is an inaccurate way to encode the data because the area is an approximate encoding, and irregular shapes make estimating relative size even harder. 2nd: This hampers my ability to gauge differences between countries without reading the text labels, so the chart struggles to convey magnitude. 3rd: The photographic noodle background adds unwanted visual elements; despite conveying only a limited set of information, the chart feels cluttered and adds extra unncessary cognitiv. Additionally, the tiny text and flags worsen legibility, and unlabelled flags leave readers guessing which country is which. Additionally,lumping remaining countries into Rest of the World with no stated reason for cutoff weakens data transparancy. I do believe other types of graph choices would avoid such a problem. Lastly, it makes no sense that the numbers are in billions, but when you hover on them, it reads the number as millions. It also not clear where the data came from, thus overall poor provenance rhetoric. 
 
       ```
     - How could this data visualization have been improved?  
       ```
-      Your answer...
+     For the good visualization. 1st: The bubble colors need more contrast. While color encodes vessel origin (Indonesian versus other flags), the choice of muted yellow-green, if replaced with more flashy color such as red, would enhance visual distinction, thus a stronger contrast would let readers separate the categories more easily at a glance. 2nd: Since bubble size encodes fishing hours, a size-to-hours legend (showing a 100-hour versus 1,000-hour circle) would let readers estimate magnitude more accturally and recover any lost precision with the visualiations. 3rd:  Overlapping circles hide individual values, one could reduce bubble opacity or add border lines(especially in the dense Papua cluster) to help preserve the number of bubbles that are recorded. 
 
-
-
-
-
+      For the bad visualization. 1st: I would replace the chart entirely with a bar chart (or a part-to-whole bar chart grouped by region) so people can visually rank each country's noodle consumption using length along a common axis, to more accurately form of encoding the data per FT Visual Vocabulary, unlike this new invented layout. 2nd-5th adjustment: Barring that, I would remove the noodle background (or replace it with a simpler illustration) to reduce background distractions. To further reduce cognitive load, I would enlarge the numbers and flags, and add country names beside each flag since many readers may not recognize them. I would additionally, and color-code each region so it is clearer which country belongs where, thus contributing to a cleaner layout convention. Lastly, more stylistically, I would swap the background for an illustration of each region's most-consumed noodle type, and thus being able to add further layer of information, and giving a purpose to the background illustration. 
 
       
       ```
